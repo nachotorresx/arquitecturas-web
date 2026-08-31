@@ -1,0 +1,22 @@
+# Compilados y build
+target/
+build/
+out/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Derby (base embebida que se genera sola)
+**/MyDerbyDb/
+derby.log
+
+# Material de la cátedra (no versionar los PDFs)
+Teoria/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
